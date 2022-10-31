@@ -4,6 +4,7 @@ Run the commands.
 conda activate <environment>
 conda list pdfstream
 conda list xpdacq
+conda list diffpy.pdfgetx
 ```
 
 * `PDFstream` and `XpdAcq` are up-to-date.
